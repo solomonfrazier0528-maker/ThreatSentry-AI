@@ -59,3 +59,7 @@ assessment results are excluded from the public repository.
 
 Improve detection accuracy, validate generated rules
 automatically, and reduce false positives.
+
+## Demo Evidence
+
+![Validation results](screenshots/demo_validation.png)
