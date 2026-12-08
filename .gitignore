@@ -1,0 +1,13 @@
+
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+security_log.txt
+
+results.csv
+results.json
+rule.txt
+
+rule_original.txt
+linux_privilege_escalation.yml
