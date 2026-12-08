@@ -1,0 +1,33 @@
+title: Brute Force SSH with Privilege Escalation and Backdoor Account Creation
+id: 8a7f9e1d-2b3c-4f5a-9e8d-7c6b5a4d3c2b
+status: experimental
+description: Detects coordinated SSH brute-force attempts (multiple failed logins across different users from same or different IPs) followed by privilege escalation (sudo to root accessing sensitive files) and/or creation of a new user with UID/GID 0 (backdoor account).
+author: Detection Engineer
+date: 2024-07-25
+logsource:
+  product: linux
+  service: auth
+detection:
+  selection:
+    - event_type: sshd_failed_password
+    - event_type: sshd_invalid_user
+    - event_type: sudo_command
+    - event_type: useradd
+  condition: |
+    (selection.event_type: sshd_failed_password or selection.event_type: sshd_invalid_user) 
+    and (
+      (selection.event_type: sshd_failed_password and count(selection.source_ip) >= 5) 
+      or 
+      (selection.event_type: sshd_invalid_user and count(selection.source_ip) >= 3)
+    )
+    and selection.event_type: sudo_command and selection.command: '/bin/cat /etc/shadow'
+    and selection.event_type: useradd and selection.uid == 0 and selection.gid == 0
+fields:
+  - source.ip
+  - user.name
+  - command
+  - user.id
+  - group.id
+falsepositives:
+  - Legitimate security testing with same patterns (ensure authorized)
+level: critical
