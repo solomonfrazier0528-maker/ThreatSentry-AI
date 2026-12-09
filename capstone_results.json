@@ -1,0 +1,742 @@
+[
+  {
+    "entry": 1,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 2,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 3,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 4,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 5,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 6,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 7,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 8,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 9,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 10,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 11,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 12,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 13,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 14,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 15,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 16,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 17,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 18,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 19,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 20,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 21,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 22,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 23,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 24,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 25,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 26,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 27,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 28,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 29,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 30,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 31,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 32,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 33,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 34,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 35,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 36,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 37,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 38,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 39,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 40,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 41,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 42,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 43,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 44,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 45,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 46,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 47,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 48,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 49,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 50,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 51,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 52,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 53,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 54,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 55,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 56,
+    "label": "SUSPICIOUS",
+    "severity": "2"
+  },
+  {
+    "entry": 57,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 58,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 59,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 60,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 61,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 62,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 63,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 64,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 65,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 66,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 67,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 68,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 69,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 70,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 71,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 72,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 73,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 74,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 75,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 76,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 77,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 78,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 79,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 80,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 81,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 82,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 83,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 84,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 85,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 86,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 87,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 88,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 89,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 90,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 91,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 92,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 93,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 94,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 95,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 96,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 97,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 98,
+    "label": "MALICIOUS",
+    "severity": "5"
+  },
+  {
+    "entry": 99,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 100,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 101,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 102,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 103,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 104,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 105,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 106,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 107,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 108,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 109,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 110,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 111,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 112,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 113,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 114,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 115,
+    "label": "SUSPICIOUS",
+    "severity": "3"
+  },
+  {
+    "entry": 116,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 117,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 118,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 119,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 120,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 121,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 122,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 123,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 124,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 125,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 126,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 127,
+    "label": "MALICIOUS",
+    "severity": "5"
+  },
+  {
+    "entry": 128,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 129,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 130,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 131,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 132,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 133,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 134,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 135,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 136,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 137,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 138,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 139,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 140,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 141,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 142,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 143,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 144,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 145,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 146,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 147,
+    "label": "BENIGN",
+    "severity": "1"
+  },
+  {
+    "entry": 148,
+    "label": "SUSPICIOUS",
+    "severity": "2"
+  }
+]

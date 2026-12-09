@@ -1,0 +1,24 @@
+title: Privilege Escalation via sudo Group Addition and Shadow File Access
+id: 8f9a7b5c-1d2e-3f4a-5b6c-7d8e9f0a1b2c
+status: experimental
+description: Detects suspicious privilege escalation where a user is added to the sudo group followed by rapid su sessions and repeated access to /etc/shadow and auth.log via sudo.
+author: Detection Engineer
+date: 2024/06/15
+logsource:
+  category: linux
+  product: systemd
+detection:
+  selection:
+    - _raw: /usermod.*add.*to group.*sudo/
+    - _raw: /usermod.*add.*to shadow group.*sudo/
+    - _raw: /su\[.*\].*\(to [^ ]+ \) root on/
+    - _raw: /sudo:.*COMMAND=.*\/etc\/shadow/
+    - _raw: /sudo:.*COMMAND=.*\/var\/log\/auth\.log/
+  condition: selection
+fields:
+  - user
+  - command
+  - host
+falsepositives:
+  - Legitimate system administration during onboarding or troubleshooting (verify context and user intent)
+level: high
