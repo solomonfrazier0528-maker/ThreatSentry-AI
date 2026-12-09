@@ -63,3 +63,20 @@ automatically, and reduce false positives.
 ## Demo Evidence
 
 ![Validation results](screenshots/demo_validation.png)
+
+## Full Demo Walkthrough
+
+### 1. Command-Line Interface
+![CLI options](screenshots/01_cli.png)
+
+### 2. Live Log Assessment
+![Live execution](screenshots/02_live_run.png)
+
+### 3. Generated Detection Rule
+![Sigma rule](screenshots/03_rule.png)
+
+### 4. Unit Testing
+![Pytest results](screenshots/04_pytest.png)
+
+### 5. Static Security Analysis
+![Semgrep results](screenshots/05_semgrep.png)
